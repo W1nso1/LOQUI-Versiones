@@ -1,6 +1,6 @@
 {
-  "version": "1.1.0",
+  "version": "1.1.1",
   "installer_url": "https://github.com/W1nso1/LOQUI-Versiones/raw/main/AlumnosLoquiSetup.exe",
-  "notas": "Mejoras en migracion de datos, permisos y botón para migrar manual",
-  "sha256": "3FE36962B7AB083761900CCD19EE31DF7D78F955881E56CF3C67ACDBA2F3B3BB"
+  "notas": "Mejoras en migracion de datos, error en matrículas resuelto y mejoras en estabilidad",
+  "sha256": "3879FF8CFB23AB461926F023975C98E5789D683DF3B984E3D744435C3D77AB7D"
 }
