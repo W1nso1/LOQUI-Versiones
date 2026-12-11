@@ -1,6 +1,6 @@
 {
-  "version": "1.2.2",
+  "version": "1.3.0",
   "installer_url": "https://github.com/W1nso1/LOQUI-Versiones/raw/main/AlumnosLoquiSetup.exe",
-  "notas": "Mejoras en intefaz, detalles en pendientes y formato excel",
-  "sha256": "8F2FCE5D3E0FCD71B40DDE97ED955CC28BD29D297667F280B8327E811FCDA12D"
+  "notas": "Mejoras en base de datos actualizada.",
+  "sha256": "C48994205BAD50F3EAD7845B519A04424B82190C80B7A5E7969E238AE649D89F"
 }
